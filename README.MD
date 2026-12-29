@@ -24,7 +24,7 @@ A Junior Data Analytics / Data Engineering project that cleans real retail invoi
 1. Put `online_retail_II.csv` into `data/raw/`.
 2. `pip install -r requirements.txt`
 3. `python src/etl.py`
-4. Run queries in `sql/` via `python src/run_sql.py` (change the file name inside `SQL_PATH`).
+4. Run all SQL queries: `python src/run_sql.py`
 
 ## Summary Table (`01_analytics.sql`)
 | Row Type | Rows | Total Amount (£) |
