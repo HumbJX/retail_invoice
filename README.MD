@@ -25,3 +25,16 @@ A Junior Data Analytics / Data Engineering project that cleans real retail invoi
 2. `pip install -r requirements.txt`
 3. `python src/etl.py`
 4. Run queries in `sql/` via `python src/run_sql.py` (change the file name inside `SQL_PATH`).
+
+## Summary Table (`01_analytics.sql`)
+| Row Type | Rows | Total Amount (£) |
+| --- | ---: | ---: |
+| `regular_sale` | 1,007,913 | 20,476,260.43 |
+| `cancelled` | 19,104 | -1,462,050.61 |
+| `adjustment` | 6,019 | -158,676.14 |
+
+## Missing `customer_id` Impact (`02_missing_customer.sql`)
+| Customer Status | Rows | Sales Amount (£) | Share of Sales |
+| --- | ---: | ---: | ---: |
+| `HAS_CUSTOMER_ID` | 779,425 | 17,374,804.25 | 84.85% |
+| `NO_CUSTOMER_ID` | 228,488 | 3,101,456.18 | 15.15% |
